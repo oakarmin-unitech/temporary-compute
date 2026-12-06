@@ -1,0 +1,20 @@
+name: Temporary compute
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Inspect temporary machine
+        run: |
+          uname -a
+          nproc
+          free -h
+          df -h
+      - name: Run your task
+        run: echo "Replace this with your automation task."
